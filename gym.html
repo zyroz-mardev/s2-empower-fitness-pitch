@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the S2 Empower Fitness website concept and plan a first-visit enquiry.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#08090c">
+  <title>S2 Empower Fitness — Make strength your standard</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="gym.js" defer></script>
+</head>
+<body class="gym-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="gym.html" aria-label="S2 Empower Fitness home"><img src="assets/mark.svg" width="46" height="36" alt=""><span>EMPOWER<br>FITNESS</span></a>
+      <nav aria-label="Gym sections"><a href="#first-visit">First visit</a><a href="#training">Training</a><a href="#questions">FAQ</a></nav>
+      <a class="pill pill-outline header-action" href="#visit">Plan a visit</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="athlete-hero gym-hero" aria-labelledby="gym-title">
+      <div class="wrap athlete-inner">
+        <h1 id="gym-title"><span>Make strength</span><span>your standard.</span></h1>
+        <img class="athlete" src="assets/athlete.webp" width="812" height="1400" alt="" fetchpriority="high">
+        <div class="hero-details">
+          <p>Strength training with room to focus. Get a feel for S2 and find a routine you’ll come back for.</p>
+          <a class="pill pill-lime" href="#visit">Plan your first visit</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section first-section" id="first-visit">
+      <div class="wrap first-layout">
+        <div>
+          <p class="eyebrow">Your first visit</p>
+          <h2>Find your feet.<br>Then find your lift.</h2>
+          <p class="intro">Come see the space, talk through your training goals and find out what membership at S2 could look like for you.</p>
+        </div>
+        <ol class="visit-steps">
+          <li><span class="step-number">01</span><div><h3>Pick a time</h3><p>Send the team an enquiry with a day and time that work for you.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>Walk the floor</h3><p>See the setup and ask where to start based on your goals.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>Talk membership</h3><p>Get current options directly from the team before you decide.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section training-section" id="training" aria-labelledby="training-title">
+      <div class="wrap">
+        <div class="center-heading">
+          <p class="eyebrow">The training experience</p>
+          <h2 id="training-title">Make the session yours.</h2>
+          <p class="intro">Three ways to think about your first session at S2.</p>
+        </div>
+        <div class="training-gallery" id="training-gallery" aria-roledescription="carousel" aria-label="Training experiences">
+          <article data-slide data-position="active"><img src="assets/strength.webp" width="504" height="504" alt="Concept photo of an athlete setting up for a deadlift" loading="lazy"><div><h3>Build strength</h3><p>Pick lifts you can practise, repeat and measure over time.</p></div></article>
+          <article data-slide data-position="after"><img src="assets/focus.webp" width="504" height="504" alt="Concept photo of an athlete training with a dumbbell" loading="lazy"><div><h3>Find a rhythm</h3><p>Choose a training day and a routine you can stick with.</p></div></article>
+          <article data-slide data-position="before"><img src="assets/coach.webp" width="504" height="504" alt="Concept photo of a coach speaking with an athlete at a rack" loading="lazy"><div><h3>Ask for guidance</h3><p>Talk through where you are and what support is available.</p></div></article>
+        </div>
+        <div class="gallery-controls">
+          <button type="button" class="pill pill-dark-outline" data-slide-step="-1" aria-controls="training-gallery">Previous</button>
+          <span class="gallery-count" id="gallery-count" aria-live="polite">1 / 3</span>
+          <button type="button" class="pill pill-dark-outline" data-slide-step="1" aria-controls="training-gallery">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="floor-feature" aria-labelledby="floor-title">
+      <img src="assets/floor.webp" width="504" height="504" alt="" loading="lazy">
+      <div class="wrap floor-inner">
+        <p class="eyebrow">S2 Empower Fitness</p>
+        <h2 id="floor-title">Room to train.<br>Focus to get stronger.</h2>
+        <a class="pill pill-lime" href="#visit">Come see the floor</a>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="visit">
+      <div class="wrap booking-layout">
+        <div>
+          <p class="eyebrow">Visit enquiry</p>
+          <h2>Let’s plan<br>your visit.</h2>
+          <p class="intro">Choose what you’d like to work on. We’ll build a short message you can copy and send to the S2 team on Instagram.</p>
+        </div>
+        <form class="visit-form" id="visit-form">
+          <div class="form-field">
+            <label for="visit-focus">Training goal</label>
+            <select id="visit-focus" required><option value="look around the gym">Look around the gym</option><option value="talk about getting started with strength training">Start strength training</option><option value="ask about building a training routine">Build a training routine</option><option value="ask about coaching options">Ask about coaching</option></select>
+          </div>
+          <div class="form-field">
+            <label for="visit-time">Preferred time</label>
+            <select id="visit-time"><option value="">Any time</option><option value="morning">Morning</option><option value="afternoon">Afternoon</option><option value="evening">Evening</option></select>
+          </div>
+          <div class="form-field">
+            <label for="visit-date">Preferred date <small>(optional)</small></label>
+            <input id="visit-date" type="date">
+          </div>
+          <div class="form-field field-wide">
+            <label for="visit-question">What would you like to ask? <small>(optional)</small></label>
+            <textarea id="visit-question" rows="2" maxlength="350" placeholder="For example, what are the current membership options?"></textarea>
+          </div>
+          <button type="submit" class="pill pill-lime field-wide">Preview my message</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="questions">
+      <div class="wrap first-layout">
+        <div><p class="eyebrow">Before you come</p><h2>Good to know.</h2></div>
+        <div class="faq-list">
+          <details><summary>Can I visit before I decide to join?</summary><p>Message S2 to arrange a time and ask what you can try during your visit.</p></details>
+          <details><summary>What if I’m new to lifting?</summary><p>Tell the team you’re getting started. They can explain the available support and help you decide where to begin.</p></details>
+          <details><summary>Where do I find current membership options?</summary><p>Ask the team on Instagram for current membership options and prices.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="gym.html" aria-label="S2 Empower Fitness home"><img src="assets/mark.svg" width="46" height="36" alt=""><span>EMPOWER<br>FITNESS</span></a>
+      <p>Independent website concept. Imagery is illustrative.</p>
+      <div><a href="https://www.instagram.com/s2empowerfitnessgym/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="index.html">Back to the pitch</a></div>
+    </div>
+  </footer>
+  <dialog id="visit-dialog" class="visit-dialog" aria-labelledby="visit-title">
+    <form method="dialog" class="dialog-close"><button type="submit" aria-label="Close visit planner">×</button></form>
+    <div class="dialog-body">
+      <p class="eyebrow">First visit</p>
+      <h2 id="visit-title">Your message.</h2>
+      <p>Copy this message, then send it to S2 to ask about availability.</p>
+      <label class="visually-hidden" for="visit-message">Your enquiry draft</label>
+      <textarea id="visit-message" rows="5" readonly></textarea>
+      <div class="action-row"><button type="button" class="pill pill-lime" id="copy-visit">Copy message</button><a class="pill pill-outline" href="https://www.instagram.com/s2empowerfitnessgym/" target="_blank" rel="noopener noreferrer">Open Instagram</a></div>
+      <p class="copy-status" id="copy-status" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
